@@ -1,0 +1,7 @@
+On a neighborhood project, {name} put in {h} hours daily for {d} days at {r} per hour and used {s} for materials. What amount of money is left?
+There were {a} {items} in a box. After {b} of them were used, how many {items} are left?
+A camping trip is {dist} km away. The car uses {use} liters per 100 km. Fuel is {price} per liter. Tolls cost {toll}. If {ppl} people share the total cost equally, what does each person pay?
+Carefully {name2} placed {b} {items} in the box and {name} placed {a} {items} in the box. How many more {items} does {name} have than {name2}?
+{name3} has {f} fewer than {name2}. {name} has {a} {items} and {name2} has {k} times as many {items} as {name}. They put the {items} together and share them equally. How many will each person get?
+Spotting a beloved {item} at {price} before tax and {tax} sales tax extra, {name} keeps {have} saved in reserve and saves {save} each week. How many weeks should {name} keep saving to get it?
+Lined up are {n} {containers} each containing {k} {items} and {extra} loose {items}. How many {items} are lined up in total?

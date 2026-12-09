@@ -1,0 +1,55 @@
+[build-system]
+requires = ["setuptools>=77"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "arsynth"
+version = "2.0.0"
+description = "Verified synthetic arithmetic and math word problems with pencil-and-paper reasoning traces and five measured difficulty levels."
+readme = "README.md"
+requires-python = ">=3.11"
+license = "Apache-2.0"
+license-files = ["LICENSE"]
+authors = [{ name = "Sagheer Labs" }]
+keywords = ["synthetic-data", "math", "arithmetic", "reasoning", "dataset", "chain-of-thought", "language-models"]
+classifiers = [
+    "Development Status :: 4 - Beta",
+    "Intended Audience :: Science/Research",
+    "Programming Language :: Python :: 3",
+    "Programming Language :: Python :: 3.11",
+    "Programming Language :: Python :: 3.12",
+    "Topic :: Scientific/Engineering :: Artificial Intelligence",
+]
+dependencies = ["pyarrow>=14"]
+
+[project.optional-dependencies]
+dev = ["pytest>=8", "pytest-xdist>=3", "ruff>=0.5"]
+
+[project.scripts]
+arsynth-build = "arsynth.build:main"
+
+[project.urls]
+Homepage = "https://github.com/sagheerlabs/arithmetic-reasoning"
+Issues = "https://github.com/sagheerlabs/arithmetic-reasoning/issues"
+Dataset = "https://huggingface.co/datasets/SagheerLab/Arithmetic-Reasoning"
+
+[tool.setuptools.packages.find]
+include = ["arsynth*"]
+
+[tool.setuptools.package-data]
+"arsynth.words" = ["templates/*.json", "templates/*.txt"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+addopts = "-q"
+
+[tool.ruff]
+line-length = 120
+target-version = "py311"
+extend-exclude = ["arsynth/words/templates"]
+
+[tool.ruff.lint]
+# Correctness checks only. The generator is the exact code that produced the released dataset, so style-only
+# rewrites are deliberately not enforced.
+select = ["E9", "F"]
+ignore = ["F541"]

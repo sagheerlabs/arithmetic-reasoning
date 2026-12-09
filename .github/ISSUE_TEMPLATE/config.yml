@@ -1,0 +1,8 @@
+blank_issues_enabled: false
+contact_links:
+  - name: Dataset discussion
+    url: https://huggingface.co/datasets/SagheerLab/Arithmetic-Reasoning/discussions
+    about: Questions about the released dataset belong on its Hugging Face page.
+  - name: Security report
+    url: https://github.com/sagheerlabs/arithmetic-reasoning/security/advisories/new
+    about: Report vulnerabilities privately, not in a public issue.

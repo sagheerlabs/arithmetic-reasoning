@@ -1,0 +1,29 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+build/
+dist/
+.pytest_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+
+# Generated datasets and caches: large, reproducible from a seed
+/out/
+*.parquet
+tools/.cache/
+
+# Secrets: API keys are read from the environment, never from files in the repo
+.env
+.env.*
+*.key
+*.pem
+
+# Editors and OS
+.idea/
+.vscode/
+.DS_Store
+Thumbs.db

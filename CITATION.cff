@@ -1,0 +1,17 @@
+cff-version: 1.2.0
+message: "If you use this software or the dataset it generates, please cite it using these metadata."
+type: software
+title: "arsynth: generator for the Arithmetic-Reasoning dataset"
+abstract: >-
+  A pure-Python generator of verified synthetic arithmetic and grade-school math problems with
+  pencil-and-paper reasoning traces and five measured difficulty levels.
+authors:
+  - name: "Sagheer Labs"
+version: 2.0.0
+license: Apache-2.0
+repository-code: "https://github.com/sagheerlabs/arithmetic-reasoning"
+keywords:
+  - synthetic data
+  - arithmetic
+  - mathematical reasoning
+  - chain of thought

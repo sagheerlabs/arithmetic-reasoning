@@ -1,0 +1,11 @@
+name: New skill or feature
+description: Suggest a new skill, level, word-problem type or tool.
+labels: [enhancement]
+body:
+  - type: textarea
+    id: what
+    attributes:
+      label: What should it do
+      description: For a skill, give an example question and the worked solution you expect.
+    validations:
+      required: true

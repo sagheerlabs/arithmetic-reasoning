@@ -1,0 +1,24 @@
+name: Wrong or unclear row
+description: A generated row has a wrong answer, a wrong trace line, or confusing wording.
+labels: [correctness]
+body:
+  - type: textarea
+    id: row
+    attributes:
+      label: The row
+      description: Paste the instruction, reasoning and answer, or the `id`.
+      render: text
+    validations:
+      required: true
+  - type: input
+    id: repro
+    attributes:
+      label: How to reproduce
+      description: Skill, level and seed, or the build command you ran.
+      placeholder: "skill=multiplication level=3 seed=42"
+  - type: textarea
+    id: expected
+    attributes:
+      label: What is wrong
+    validations:
+      required: true
